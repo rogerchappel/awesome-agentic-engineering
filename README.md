@@ -93,6 +93,7 @@ Concrete ways to use agents responsibly inside real repositories and delivery pr
 - [Architecture Decision Records](https://adr.github.io/) — Lightweight decision records that preserve why an agent-assisted design choice was made.
 - [Google Engineering Practices Review Guide](https://google.github.io/eng-practices/review/) — Practical review guidance that translates well to human review of agent-generated patches.
 - [GitHub Pull Request Reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests) — Review workflow documentation for structuring approvals, comments, and merge readiness.
+- [progon test runbook](https://github.com/rebaseandpanic/progon/blob/main/client/docs/agent-runbook.md) — Shows how coding agents can run existing tests on shared VMs with one command, read a concise verdict, and open failure details on demand.
 
 ## Roger's agentic engineering tools
 

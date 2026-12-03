@@ -86,7 +86,8 @@
         {"name":"Keep a Changelog","url":"https://keepachangelog.com/","description":"Human-readable changelog format useful for summarizing agent-produced changes clearly.","tags":["changelog","release","documentation"]},
         {"name":"Architecture Decision Records","url":"https://adr.github.io/","description":"Lightweight decision records that preserve why an agent-assisted design choice was made.","tags":["architecture","documentation","decisions"]},
         {"name":"Google Engineering Practices Review Guide","url":"https://google.github.io/eng-practices/review/","description":"Practical review guidance that translates well to human review of agent-generated patches.","tags":["review","quality","process"]},
-        {"name":"GitHub Pull Request Reviews","url":"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests","description":"Review workflow documentation for structuring approvals, comments, and merge readiness.","tags":["review","github","collaboration"]}
+        {"name":"GitHub Pull Request Reviews","url":"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests","description":"Review workflow documentation for structuring approvals, comments, and merge readiness.","tags":["review","github","collaboration"]},
+        {"name":"progon test runbook","url":"https://github.com/rebaseandpanic/progon/blob/main/client/docs/agent-runbook.md","description":"Shows how coding agents can run existing tests on shared VMs with one command, read a concise verdict, and open failure details on demand.","tags":["testing","verification","coding-agent"]}
       ]
     },
     {
