@@ -48,6 +48,7 @@ Libraries and runtimes for building agents that plan, call tools, maintain state
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) — SDK for connecting prompts, planners, memory, and plugins into enterprise AI applications.
 - [LlamaIndex](https://github.com/run-llama/llama_index) — Data and agent framework for retrieval-heavy applications over documents, tools, and knowledge sources.
 - [Tale](https://github.com/tale-project/tale) — Coordinate coding agents in persistent sandboxes with task delegation and review of their reports and deliverables.
+- [ProPR](https://propr.dev/) — Self-hosted coding-agent orchestration that runs GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review.
 
 ## Protocols, tools, and context plumbing
 
