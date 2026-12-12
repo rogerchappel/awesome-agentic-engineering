@@ -35,6 +35,7 @@ Tools that can inspect, edit, test, and iterate on software projects with varyin
 - [Continue](https://github.com/continuedev/continue) — Open-source AI code assistant framework for chat, autocomplete, and custom model workflows.
 - [Cursor](https://www.cursor.com/) — AI-first editor combining codebase-aware chat, inline edits, and agentic implementation workflows.
 - [Windsurf](https://windsurf.com/) — Agentic development environment built around codebase context and multi-step software changes.
+- [Orkas](https://orkas.ai/?source=gh_agenticfield) — Desktop workspace for running installed coding agents such as Claude Code and Codex in a project folder and reviewing their permission requests from the task.
 
 ## Agent frameworks and orchestration
 
