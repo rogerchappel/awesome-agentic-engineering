@@ -71,6 +71,7 @@ Systems for proving agent work, measuring quality, replaying traces, and catchin
 - [OpenAI Evals](https://github.com/openai/evals) — Framework and registry for evaluating model behavior with reproducible task definitions.
 - [DeepEval](https://github.com/confident-ai/deepeval) — LLM evaluation framework for correctness, faithfulness, regression tests, and CI checks.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) — Benchmark for evaluating systems that solve real software engineering issues from repositories.
+- [Zipline](https://zipline.fast/docs/mcp) — Hosted GitHub Actions runners with an MCP server that lets agents read failed job logs and rerun jobs.
 
 ## Safety, governance, and secure execution
 
