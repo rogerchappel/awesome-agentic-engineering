@@ -93,6 +93,7 @@ Concrete ways to use agents responsibly inside real repositories and delivery pr
 - [Architecture Decision Records](https://adr.github.io/) — Lightweight decision records that preserve why an agent-assisted design choice was made.
 - [Google Engineering Practices Review Guide](https://google.github.io/eng-practices/review/) — Practical review guidance that translates well to human review of agent-generated patches.
 - [GitHub Pull Request Reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests) — Review workflow documentation for structuring approvals, comments, and merge readiness.
+- [Agent Handoff Kit](https://github.com/Aneeshg-del/agent-handoff-kit) — Python CLI that produces bounded Git-state snapshots and checks structured handoff headings when transferring repository work between coding agents or maintainers.
 
 ## Roger's agentic engineering tools
 
